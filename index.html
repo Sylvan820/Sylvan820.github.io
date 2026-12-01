@@ -73,6 +73,9 @@ My research lies in <strong>MLSys</strong>, <strong>LLM Inference</strong>, <str
 <h2 id="news-heading">Recent News</h2>
 <ul class="news-list">
 <li>
+<time datetime="2026-12-01">[2026/12]</time> Our <a href="https://arxiv.org/abs/2611.37561">DMTP paper</a> is now available on arXiv and <a href="https://huggingface.co/papers/2611.37561">Hugging Face Papers</a>. We plan to release DMTP for Qwen4 in a future update. Stay tuned!
+</li>
+<li>
 <time datetime="2026-11">[2026/11]</time> <a href="https://sylvan820.github.io/D-MTP/v1.5.html">DMTP V1.5</a> is now available, highlighting the benefits of shifting the draft. We have released the training code, inference code, and model weights.
 </li>
 <li>
@@ -156,18 +159,18 @@ Advisor: <a href="https://cwang-zju.github.io/">Cong Wang</a>
 
 <article class="pub">
 <div class="pub-media">
-<a href="https://sylvan820.github.io/D-MTP/" aria-label="Read the DMTP technical blog">
-<img src="pubs/dmtp.png" alt="DMTP: MTP first-token prediction and hidden-state fusion for parallel DFlash drafting" />
+<a href="https://arxiv.org/html/2611.37561v1#S1.F1" aria-label="View the DMTP architecture figure in the paper">
+<img src="dmtp-paper.png" alt="DMTP paper architecture: native MTP proposes T1 and adds a hidden-state residual at its embedding; DFlash drafts T2–T7 in parallel" />
 </a>
 </div>
 <div class="pub-body">
 <h3 class="papertitle">
-DMTP: A Better First Token for Block Drafting via MTP
+<a href="https://arxiv.org/abs/2611.37561">DMTP: A Better First Token for Block Drafting via MTP</a>
 </h3>
-<p class="authors"><strong>Yuhao Shen</strong></p>
-<p class="venue"><em>Technical Blog</em> (2026) &middot; V1.5 released. Training code, inference code, and model weights are available.</p>
-<p class="summary">Reusing pretrained MTP's first-token prediction and hidden states to improve parallel drafting with DFlash and DFlash2.</p>
-<p class="links"><a href="https://sylvan820.github.io/D-MTP/">Blog V1</a>, <a href="https://sylvan820.github.io/D-MTP/v1.5.html">Blog V1.5</a>, <a href="https://github.com/sgl-project/SpecForge/pull/1067">Training code</a>, <a href="https://github.com/Sylvan820/sglang-dmtp/tree/dmtp-qsa-four-slot-20261113">Inference code</a>, <a href="https://huggingface.co/Piggy12/Qwen3.6-27B-DMTP">3.6-27B weights</a>, <a href="https://huggingface.co/Piggy12/Qwen3.8-next-120b-dmtp">3.8-Next-120B weights</a></p>
+<p class="authors"><strong>Yuhao Shen</strong>, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang</p>
+<p class="venue"><em>arXiv</em> (2026) &middot; Training code, inference code, and model weights are available.</p>
+<p class="summary">Native MTP proposes a stronger first token; a lightweight hidden-state residual conditions DFlash/DFlash2 to draft the continuation in parallel.</p>
+<p class="links"><a href="https://arxiv.org/abs/2611.37561">Paper</a>, <a href="https://huggingface.co/papers/2611.37561">Hugging Face Papers</a>, <a href="https://sylvan820.github.io/D-MTP/">Blog V1</a>, <a href="https://sylvan820.github.io/D-MTP/v1.5.html">Blog V1.5</a>, <a href="https://github.com/sgl-project/SpecForge/pull/1067">Training code</a>, <a href="https://github.com/Sylvan820/sglang-dmtp/tree/dmtp-qsa-four-slot-20261113">Inference code</a>, <a href="https://huggingface.co/Piggy12/Qwen3.6-27B-DMTP">3.6-27B weights</a>, <a href="https://huggingface.co/Piggy12/Qwen3.8-next-120b-dmtp">3.8-Next-120B weights</a></p>
 </div>
 </article>
 
